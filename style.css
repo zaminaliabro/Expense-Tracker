@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background: #f6f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+.card {
+  background: #fff;
+  width: 700px;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  flex: 1;
+}
+.form input[type="number"] {
+  max-width: 120px;
+}
+.form button {
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.form button:hover {
+  opacity: 0.9;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+thead {
+  background: #f1f1f1;
+}
+th,
+td {
+  padding: 10px;
+  text-align: left;
+}
+tbody tr {
+  border-bottom: 1px solid #eee;
+}
+.delete {
+  color: blue;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+}
+.total {
+  text-align: right;
+  margin-top: 12px;
+  font-weight: bold;
+}
+#addBtn {
+  background-color: #008cba;
+}
